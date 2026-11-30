@@ -1,0 +1,21 @@
+NISA PLANNER — TABLETE UYGULAMA OLARAK KURULUM REHBERİ
+
+1. Bu ZIP dosyasını aç. İçinde şu 5 dosya olacak:
+   - index.html
+   - manifest.json
+   - sw.js
+   - icon-192.png
+   - icon-512.png
+
+2. GitHub'da yeni bir depo (New repository, örn. nisa-planner, Public) oluştur.
+   "Add file -> Upload files" diyerek bu 5 dosyanın tamamını yükle ve "Commit changes"e bas.
+
+3. Deponun "Settings -> Pages" sekmesine gir.
+   Branch kısmından "main" ve "/ (root)" seçip "Save"e tıkla.
+   1-2 dakika içinde sitenin adresi (https://kullaniciadin.github.io/nisa-planner/) hazır olacak.
+
+4. Tabletten uygulama olarak yükle:
+   - iPad (Safari): Adresi aç -> Paylaş simgesi -> "Ana Ekrana Ekle" -> Ekle.
+   - Android Tablet (Chrome): Adresi aç -> Sağ üst menü (⋮) -> "Uygulamayı yükle" veya "Ana ekrana ekle".
+
+Artık ana ekranda bordo-altın NISA PLANNER ikonuyla, tarayıcı çubuğu olmadan tam ekran ve çevrimdışı çalışacak!
